@@ -122,15 +122,15 @@ Delete %s?	Видалити %s?
 Deleting…	Видалення…
 Download %s	Завантажити: %s
 Download and prepare	Завантажити й підготувати
-Download. %s suits this screen	Завантажуються. Для цього екрана підходить %s
-Download. Best for this screen: %s	Завантажити. Радимо: %s
-Downloading in the background	Завантажуються у фоні
+Download. %s suits this screen	З інтернету. Для цього екрана підходить %s
+Download. Best for this screen: %s	З інтернету. Радимо: %s
+Downloading in the background	Фонове завантаження
 Free %s	Вільно: %s
 If you stop, the maps already made are kept.	Якщо зупинити, готові мапи збережуться.
 Improve graphics?	Покращити графіку?
 Improved graphics files	Файли покращеної графіки
 Improved movies are not available for download yet.	Покращені ролики поки не можна завантажити.
-Already installed	Уже встановлені
+Already installed	Уже встановлено
 Local maps	Локальні мапи
 Manage files…	Керування файлами…
 Movies	Ролики
@@ -138,7 +138,7 @@ Movies %s	Ролики %s
 No connection	Немає з’єднання
 No connection. The downloaded part is kept.	Немає з’єднання. Завантажене збережено.
 Not enough disk space.	Бракує місця на диску.
-Not installed	Не встановлені
+Not installed	Не встановлено
 Prepare %s	Підготувати: %s
 Prepare maps, add or delete movies.	Підготовка мап, завантаження й видалення роликів.
 Preparing improved graphics	Підготовка покращеної графіки
@@ -154,3 +154,22 @@ You can play now: movies keep downloading in the background, maps continue at th
 You can play now: movies keep downloading in the background.	Можна грати: ролики довантажаться у фоні.
 about %d min left	залишилося близько %d хв
 Edge scroll speed	Швидкість біля краю
+Character portraits	Портрети персонажів
+Item icons	Значки предметів
+Videos	Ролики
+Story slides	Сюжетні ілюстрації
+World map	Мапа світу
+Detailed local maps	Докладні локальні мапи
+World textures	Текстури світу
+Visual enhancements	Покращення графіки
+Improved graphics	Покращена графіка
+On	Увімкнено
+Off	Вимкнено
+Use clearer portraits when installed.	Чіткіші портрети, якщо їх установлено.
+Use clearer inventory icons when installed.	Чіткіші значки, якщо їх установлено.
+Play improved videos when installed.	Покращені ролики, якщо їх установлено.
+Use sharper pictures.	Чіткіші ілюстрації.
+Use a sharper map.	Чіткіша мапа.
+Show extra detail on prepared local maps.	Більше деталей на готових локальних мапах.
+Use sharper world textures when the pack is installed.	Чіткіші текстури світу, якщо пакет установлено.
+Turn off enhancements without losing your choices.	Вимикає покращення, але зберігає ваш вибір.
